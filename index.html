@@ -12,7 +12,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%}
 body{font:16px/1.4 "Avenir Next",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);font-variant-numeric:tabular-nums;padding-top:env(safe-area-inset-top,0)}
-#app{max-width:560px;margin:0 auto;padding:12px 14px calc(88px + env(safe-area-inset-bottom,0))}
+#app{max-width:560px;margin:0 auto;padding:12px 14px calc(150px + env(safe-area-inset-bottom,0))}
 h2{margin:6px 0 12px;font-size:24px;letter-spacing:-.01em}
 .mut{color:var(--mut);font-size:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
@@ -50,8 +50,12 @@ textarea{width:100%;min-height:72px;border:1px solid var(--line);border-radius:1
 .prog.on{border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
 .prog b{display:block;font-size:17px}
 nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
-nav button{flex:1;min-height:60px;border:0;background:none;font-weight:600;color:var(--mut)}
+nav button{flex:1;min-height:60px;border:0;background:none;font-weight:600;font-size:13px;color:var(--mut);padding:0 2px}
 nav button.on{color:var(--ac)}
+#rt{position:fixed;left:12px;right:12px;bottom:calc(68px + env(safe-area-inset-bottom,0));max-width:536px;margin:0 auto;display:flex;align-items:center;gap:10px;background:var(--ac);color:var(--on);border-radius:14px;padding:10px 12px;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+#rt[hidden]{display:none}
+#rt b{font-size:22px;flex:1}
+#rt button{min-height:44px;border:0;border-radius:10px;padding:0 14px;font-weight:700;background:rgba(255,255,255,.22);color:inherit}
 dialog{border:0;border-radius:16px;background:var(--card);color:var(--tx);width:min(90vw,380px);padding:20px}
 dialog::backdrop{background:rgba(0,0,0,.55)}
 dialog h3{margin:0 0 8px}
@@ -64,16 +68,18 @@ dialog h3{margin:0 0 8px}
 <nav>
   <button data-act="tab" data-t="workout">Workout</button>
   <button data-act="tab" data-t="programs">Programs</button>
+  <button data-act="tab" data-t="hist">History</button>
   <button data-act="tab" data-t="supps">Supplements</button>
   <button data-act="tab" data-t="maxes">Maxes</button>
 </nav>
+<div id="rt" hidden><b id="rtx"></b><button data-act="r30"></button><button data-act="rskip"></button></div>
 <dialog id="dlg"></dialog>
 <script>
 const $ = s => document.querySelector(s);
 const KEY = 'gymtracker.v1';
 const INC = { lb: [5, 2.5], kg: [2.5, 1.25] };
 const NAMES = { squat: 'Squat', bench: 'Bench', deadlift: 'Deadlift' };
-let S = { unit: 'lb', inc: 5, maxes: { squat: '', bench: '', deadlift: '' }, lang: 'system', cardio: {}, supps: [], pid: null, w: 1, d: null, done: {}, acc: {}, notes: {} };
+let S = { unit: 'lb', inc: 5, maxes: { squat: '', bench: '', deadlift: '' }, lang: 'system', rest: 180, log: {}, cardio: {}, supps: [], pid: null, w: 1, d: null, done: {}, acc: {}, notes: {} };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 let IDX = [], EX = {}, PROG = null, tab = 'workout', err = '';
@@ -85,8 +91,8 @@ const rnd = v => Math.round(v / S.inc) * S.inc;
 const wt = (b, p) => { const m = parseFloat(S.maxes[b]); return m > 0 ? rnd(m * p) : null; };
 const name = id => (EX[id] && (EX[id].name[lang()] || EX[id].name.en)) || id;
 const LANG = {
-  en: { nav_workout: 'Workout', nav_programs: 'Programs', nav_maxes: 'Maxes', choose_start: 'Choose a program to start training.', choose: 'Choose a program', prev_week: 'Previous week', next_week: 'Next week', week_of: 'Week {n} of {m}', day: 'Day {n}', need_maxes: 'Enter all three maxes to see weights. Showing percentages for now.', set_maxes: 'Set maxes', rest_day: 'Rest day', comp_day: 'Competition day', covers: 'Covers days {d}', range: 'Range {a}–{b} {u}.', midpoint: 'Suggested: midpoint of range', weight: 'Weight', set_n: 'Set {n}', notes_ph: 'Day notes: warm-up, extra cardio, how it felt…', notes: 'Day notes', next_day: 'Next day', squat: 'Squat', bench: 'Bench', deadlift: 'Deadlift', max_note: '1RM or Training Max', round_to: 'Round weights to', language: 'Language', sys: 'System', load_err: 'Couldn’t load the programs', open_hint: 'Open this page from GitHub Pages (or a local web server), not as a local file.', loading: 'Loading programs…', weeks: { one: '{n} week', other: '{n} weeks' }, lift_days: 'lifting days {d}', unit_q: 'Change units to {u}?', unit_body: 'Convert your maxes, or keep the numbers and only change the unit?', convert: 'Convert', keep: 'Keep numbers', cancel: 'Cancel', cardio: 'Cardio', cardio_ph: 'e.g. Ran 3 km in 30 min', last_week: 'Last week', mark_done: 'Mark done', done: 'Done', nav_supps: 'Supplements', supp_ph: 'e.g. Creatine 5 g, morning', supp_add: 'Add', supp_empty: 'No supplements yet', supp_del: 'Remove this supplement?', data: 'Data', export: 'Export backup', import: 'Import backup', import_ok: 'Backup restored', import_err: 'That file couldn’t be read' },
-  pl: { nav_workout: 'Trening', nav_programs: 'Programy', nav_maxes: 'Maksy', choose_start: 'Wybierz program, aby zacząć trening.', choose: 'Wybierz program', prev_week: 'Poprzedni tydzień', next_week: 'Następny tydzień', week_of: 'Tydzień {n} z {m}', day: 'Dzień {n}', need_maxes: 'Wpisz wszystkie trzy maksy, aby zobaczyć ciężary. Na razie widać procenty.', set_maxes: 'Ustaw maksy', rest_day: 'Dzień odpoczynku', comp_day: 'Dzień zawodów', covers: 'Obejmuje dni: {d}', range: 'Zakres {a}–{b} {u}.', midpoint: 'Sugerowane: środek zakresu', weight: 'Ciężar', set_n: 'Seria {n}', notes_ph: 'Notatki do dnia: rozgrzewka, dodatkowe cardio, jak poszło…', notes: 'Notatki do dnia', next_day: 'Następny dzień', squat: 'Przysiad', bench: 'Wyciskanie leżąc', deadlift: 'Martwy ciąg', max_note: '1RM lub maks treningowy', round_to: 'Zaokrąglaj ciężary do', language: 'Język', sys: 'Systemowy', load_err: 'Nie udało się wczytać programów', open_hint: 'Otwórz tę stronę przez GitHub Pages (lub lokalny serwer), a nie jako plik lokalny.', loading: 'Wczytywanie programów…', weeks: { one: '{n} tydzień', few: '{n} tygodnie', many: '{n} tygodni', other: '{n} tygodnia' }, lift_days: 'dni treningowe: {d}', unit_q: 'Zmienić jednostki na {u}?', unit_body: 'Przeliczyć maksy, czy zostawić liczby i zmienić tylko jednostkę?', convert: 'Przelicz', keep: 'Zostaw liczby', cancel: 'Anuluj', cardio: 'Cardio', cardio_ph: 'np. Bieg 3 km w 30 min', last_week: 'W zeszłym tygodniu', mark_done: 'Oznacz jako zrobione', done: 'Zrobione', nav_supps: 'Suplementy', supp_ph: 'np. Kreatyna 5 g, rano', supp_add: 'Dodaj', supp_empty: 'Brak suplementów', supp_del: 'Usunąć ten suplement?', data: 'Dane', export: 'Eksportuj kopię zapasową', import: 'Importuj kopię zapasową', import_ok: 'Kopia zapasowa przywrócona', import_err: 'Nie udało się odczytać tego pliku' }
+  en: { nav_workout: 'Workout', nav_programs: 'Programs', nav_maxes: 'Maxes', choose_start: 'Choose a program to start training.', choose: 'Choose a program', prev_week: 'Previous week', next_week: 'Next week', week_of: 'Week {n} of {m}', day: 'Day {n}', need_maxes: 'Enter all three maxes to see weights. Showing percentages for now.', set_maxes: 'Set maxes', rest_day: 'Rest day', comp_day: 'Competition day', covers: 'Covers days {d}', range: 'Range {a}–{b} {u}.', midpoint: 'Suggested: midpoint of range', weight: 'Weight', set_n: 'Set {n}', notes_ph: 'Day notes: warm-up, extra cardio, how it felt…', notes: 'Day notes', next_day: 'Next day', squat: 'Squat', bench: 'Bench', deadlift: 'Deadlift', max_note: '1RM or Training Max', round_to: 'Round weights to', language: 'Language', sys: 'System', load_err: 'Couldn’t load the programs', open_hint: 'Open this page from GitHub Pages (or a local web server), not as a local file.', loading: 'Loading programs…', weeks: { one: '{n} week', other: '{n} weeks' }, lift_days: 'lifting days {d}', unit_q: 'Change units to {u}?', unit_body: 'Convert your maxes, or keep the numbers and only change the unit?', convert: 'Convert', keep: 'Keep numbers', cancel: 'Cancel', cardio: 'Cardio', cardio_ph: 'e.g. Ran 3 km in 30 min', last_week: 'Last week', mark_done: 'Mark done', done: 'Done', nav_supps: 'Supplements', supp_ph: 'e.g. Creatine 5 g, morning', supp_add: 'Add', supp_empty: 'No supplements yet', supp_del: 'Remove this supplement?', data: 'Data', export: 'Export backup', import: 'Import backup', import_ok: 'Backup restored', import_err: 'That file couldn’t be read', nav_hist: 'History', hist_empty: 'Tick off sets in a workout and they will show up here.', hist_workouts: 'Recent workouts', wk: 'Week {n}', sets_n: { one: '{n} set', other: '{n} sets' }, rest: 'Rest', skip: 'Skip', add30: '+30 s', next_set: 'Next set', rest_time: 'Rest timer' },
+  pl: { nav_workout: 'Trening', nav_programs: 'Programy', nav_maxes: 'Maksy', choose_start: 'Wybierz program, aby zacząć trening.', choose: 'Wybierz program', prev_week: 'Poprzedni tydzień', next_week: 'Następny tydzień', week_of: 'Tydzień {n} z {m}', day: 'Dzień {n}', need_maxes: 'Wpisz wszystkie trzy maksy, aby zobaczyć ciężary. Na razie widać procenty.', set_maxes: 'Ustaw maksy', rest_day: 'Dzień odpoczynku', comp_day: 'Dzień zawodów', covers: 'Obejmuje dni: {d}', range: 'Zakres {a}–{b} {u}.', midpoint: 'Sugerowane: środek zakresu', weight: 'Ciężar', set_n: 'Seria {n}', notes_ph: 'Notatki do dnia: rozgrzewka, dodatkowe cardio, jak poszło…', notes: 'Notatki do dnia', next_day: 'Następny dzień', squat: 'Przysiad', bench: 'Wyciskanie leżąc', deadlift: 'Martwy ciąg', max_note: '1RM lub maks treningowy', round_to: 'Zaokrąglaj ciężary do', language: 'Język', sys: 'Systemowy', load_err: 'Nie udało się wczytać programów', open_hint: 'Otwórz tę stronę przez GitHub Pages (lub lokalny serwer), a nie jako plik lokalny.', loading: 'Wczytywanie programów…', weeks: { one: '{n} tydzień', few: '{n} tygodnie', many: '{n} tygodni', other: '{n} tygodnia' }, lift_days: 'dni treningowe: {d}', unit_q: 'Zmienić jednostki na {u}?', unit_body: 'Przeliczyć maksy, czy zostawić liczby i zmienić tylko jednostkę?', convert: 'Przelicz', keep: 'Zostaw liczby', cancel: 'Anuluj', cardio: 'Cardio', cardio_ph: 'np. Bieg 3 km w 30 min', last_week: 'W zeszłym tygodniu', mark_done: 'Oznacz jako zrobione', done: 'Zrobione', nav_supps: 'Suplementy', supp_ph: 'np. Kreatyna 5 g, rano', supp_add: 'Dodaj', supp_empty: 'Brak suplementów', supp_del: 'Usunąć ten suplement?', data: 'Dane', export: 'Eksportuj kopię zapasową', import: 'Importuj kopię zapasową', import_ok: 'Kopia zapasowa przywrócona', import_err: 'Nie udało się odczytać tego pliku', nav_hist: 'Historia', hist_empty: 'Zalicz serie w treningu, a pojawią się tutaj.', hist_workouts: 'Ostatnie treningi', wk: 'Tydzień {n}', sets_n: { one: '{n} seria', few: '{n} serie', many: '{n} serii', other: '{n} serii' }, rest: 'Odpoczynek', skip: 'Pomiń', add30: '+30 s', next_set: 'Następna seria', rest_time: 'Minutnik odpoczynku' }
 };
 const lang = () => (S.lang === 'pl' || S.lang === 'en') ? S.lang : ((navigator.language || 'en').toLowerCase().startsWith('pl') ? 'pl' : 'en');
 const t = (k, v) => {
@@ -137,13 +143,13 @@ function vWorkout() {
     if (e.note) h += `<div class="mut">${esc(e.note)}</div>`;
     h += note + '<div class="tiles">';
     T.forEach((tl, ti) => {
-      let top = '';
+      let top = '', nw = '';
       if (!acc) {
         const p = tl.p, mid = typeof p === 'object' ? (p.min + p.max) / 2 : p;
-        const w = wt(e.basis, mid);
+        const w = wt(e.basis, mid); nw = w != null ? w : '';
         top = w != null ? (typeof p === 'object' ? '~' : '') + f(w) : f(mid * 100) + '%';
       }
-      h += `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${tl.opt ? 'opt' : ''}" aria-label="${t('set_n', { n: ti + 1 })}" data-act="tick" data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${tl.r}</span></button>`;
+      h += `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${tl.opt ? 'opt' : ''}" aria-label="${t('set_n', { n: ti + 1 })}" data-act="tick" data-e="${e.id}" data-w="${nw}" data-r="${tl.r}" data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${tl.r}</span></button>`;
     });
     h += '</div></div>';
   });
@@ -163,9 +169,29 @@ function vSupps() {
   return `<h2>${t('nav_supps')}</h2><div class="card"><div class="row"><input id="sin" style="flex:1;width:auto;text-align:left" placeholder="${t('supp_ph')}" aria-label="${t('nav_supps')}"><button class="btn" style="width:auto" data-act="sadd">${t('supp_add')}</button></div>${rows}</div>`;
 }
 function addSupp() { const i = $('#sin'), v = i && i.value.trim(); if (v) { S.supps.push(v); save(); render(); } }
+function vHistory() {
+  const L = Object.entries(S.log).map(([k, v]) => Object.assign({ k: k.split('|') }, v));
+  let h = `<h2>${t('nav_hist')}</h2>`;
+  if (!L.length) return h + `<p class="mut">${t('hist_empty')}</p>`;
+  const day = ts => new Date(ts).toLocaleDateString(lang());
+  const cv = x => x.u == S.unit ? x.w : x.w * (S.unit == 'kg' ? 0.45359237 : 1 / 0.45359237);
+  const LIFT = { squat: 'squat', bench: 'bench_press', deadlift: 'deadlift' };
+  for (const b in LIFT) {
+    const by = {};
+    L.filter(x => x.e == LIFT[b] && x.w != null).forEach(x => { const d = day(x.ts), w = cv(x); if (!by[d] || w > by[d].w) by[d] = { w, r: x.r, ts: x.ts }; });
+    const rows = Object.values(by).sort((a, c) => a.ts - c.ts).slice(-8);
+    if (!rows.length) continue;
+    const mx = Math.max(...rows.map(r => r.w));
+    h += `<div class="card"><b>${t(b)}</b>` + rows.map(r => `<div class="row" style="margin:8px 0 0"><span style="color:var(--mut);font-size:14px;font-weight:400;flex:0 0 82px">${day(r.ts)}</span><div style="flex:1;background:var(--tile);border-radius:6px;height:22px"><div style="width:${Math.round(r.w / mx * 100)}%;height:100%;background:var(--ac);border-radius:6px"></div></div><span style="flex:0 0 104px;text-align:right;font-weight:600">${f(Math.round(r.w * 10) / 10)} ${S.unit} ×${r.r}</span></div>`).join('') + '</div>';
+  }
+  const g = {};
+  L.forEach(x => { const id = x.k.slice(0, 3).join('|'); const o = g[id] || (g[id] = { p: x.k[0], w: x.k[1], d: x.k[2], n: 0, ts: 0 }); o.n++; o.ts = Math.max(o.ts, x.ts); });
+  h += `<div class="card"><b>${t('hist_workouts')}</b>` + Object.values(g).sort((a, c) => c.ts - a.ts).slice(0, 15).map(o => `<div style="margin-top:10px"><div>${esc((IDX.find(i => i.id == o.p) || {}).name || o.p)} · ${t('wk', { n: o.w })} · ${t('day', { n: o.d })}</div><div class="mut">${day(o.ts)} · ${t('sets_n', { n: o.n })}</div></div>`).join('') + '</div>';
+  return h;
+}
 function vMaxes() {
   const rows = ['squat', 'bench', 'deadlift'].map(b => `<label class="row"><span>${t(b)}</span><input type="number" inputmode="decimal" step="any" value="${esc(S.maxes[b])}" data-act="max" data-b="${b}"><span class="mut">${S.unit}</span></label>`).join('');
-  return `<h2>${t('nav_maxes')}</h2><div class="card"><div class="seg"><button class="${S.unit == 'lb' ? 'on' : ''}" data-act="unit" data-u="lb">lb</button><button class="${S.unit == 'kg' ? 'on' : ''}" data-act="unit" data-u="kg">kg</button></div>${rows}<p class="mut" style="margin-top:0">${t('max_note')}</p><label class="row"><span>${t('round_to')}</span><select data-act="inc">${INC[S.unit].map(i => `<option value="${i}" ${i == S.inc ? 'selected' : ''}>${i}</option>`).join('')}</select><span class="mut">${S.unit}</span></label></div><div class="card"><label class="row"><span>${t('language')}</span><select data-act="lang">${[['system', t('sys')], ['en', 'English'], ['pl', 'Polski']].map(([v, l]) => `<option value="${v}" ${v == S.lang ? 'selected' : ''}>${l}</option>`).join('')}</select></label></div><div class="card"><div class="mut" style="margin-bottom:8px">${t('data')}</div><button class="btn ghost" data-act="export">${t('export')}</button><button class="btn ghost" style="margin-top:8px" data-act="import">${t('import')}</button><input type="file" id="imp" accept="application/json,.json" hidden></div>`;
+  return `<h2>${t('nav_maxes')}</h2><div class="card"><div class="seg"><button class="${S.unit == 'lb' ? 'on' : ''}" data-act="unit" data-u="lb">lb</button><button class="${S.unit == 'kg' ? 'on' : ''}" data-act="unit" data-u="kg">kg</button></div>${rows}<p class="mut" style="margin-top:0">${t('max_note')}</p><label class="row"><span>${t('round_to')}</span><select data-act="inc">${INC[S.unit].map(i => `<option value="${i}" ${i == S.inc ? 'selected' : ''}>${i}</option>`).join('')}</select><span class="mut">${S.unit}</span></label><label class="row"><span>${t('rest_time')}</span><select data-act="rest">${[60, 90, 120, 180, 240, 300].map(v => `<option value="${v}" ${v == S.rest ? 'selected' : ''}>${v}</option>`).join('')}</select><span class="mut">s</span></label></div><div class="card"><label class="row"><span>${t('language')}</span><select data-act="lang">${[['system', t('sys')], ['en', 'English'], ['pl', 'Polski']].map(([v, l]) => `<option value="${v}" ${v == S.lang ? 'selected' : ''}>${l}</option>`).join('')}</select></label></div><div class="card"><div class="mut" style="margin-bottom:8px">${t('data')}</div><button class="btn ghost" data-act="export">${t('export')}</button><button class="btn ghost" style="margin-top:8px" data-act="import">${t('import')}</button><input type="file" id="imp" accept="application/json,.json" hidden></div>`;
 }
 
 function vPrograms() {
@@ -175,7 +201,7 @@ function vPrograms() {
 }
 
 function render() {
-  $('#app').innerHTML = tab == 'workout' ? vWorkout() : tab == 'maxes' ? vMaxes() : tab == 'supps' ? vSupps() : vPrograms();
+  $('#app').innerHTML = tab == 'workout' ? vWorkout() : tab == 'maxes' ? vMaxes() : tab == 'supps' ? vSupps() : tab == 'hist' ? vHistory() : vPrograms();
   document.querySelectorAll('nav button').forEach(b => { b.textContent = t('nav_' + b.dataset.t); b.classList.toggle('on', b.dataset.t == tab); });
 }
 function redraw() { const y = scrollY; render(); scrollTo(0, y); }
@@ -198,11 +224,41 @@ function setUnit(u, convert) {
 }
 function allDays() { return PROG.weeks.flatMap(w => [1, 2, 3, 4, 5, 6, 7].map(n => [w.week, n])); }
 
+let rest = { end: 0, fired: false }, wl = null, ac = null;
+const mmss = n => Math.floor(n / 60) + ':' + String(n % 60).padStart(2, '0');
+function beep() {
+  try { const o = ac.createOscillator(), g = ac.createGain(); o.connect(g); g.connect(ac.destination); o.frequency.value = 880; g.gain.value = 0.2; o.start(); o.stop(ac.currentTime + 0.35); } catch (e) {}
+}
+function startRest() {
+  rest = { end: Date.now() + S.rest * 1000, fired: false };
+  try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); } catch (e) {}
+  try { if (!wl && navigator.wakeLock) navigator.wakeLock.request('screen').then(l => { wl = l; l.addEventListener('release', () => { wl = null; }); }).catch(() => {}); } catch (e) {}
+  updRest();
+}
+function stopRest() { rest.end = 0; if (wl) { wl.release().catch(() => {}); wl = null; } updRest(); }
+function updRest() {
+  const el = $('#rt');
+  if (!rest.end) { el.hidden = true; return; }
+  const left = Math.ceil((rest.end - Date.now()) / 1000), b = el.querySelectorAll('button');
+  el.hidden = false;
+  if (left <= 0) { if (!rest.fired) { rest.fired = true; beep(); } $('#rtx').textContent = t('next_set'); if (left < -8) stopRest(); }
+  else $('#rtx').textContent = t('rest') + ' ' + mmss(left);
+  b[0].textContent = t('add30'); b[1].textContent = t('skip');
+}
+setInterval(updRest, 500);
+
 document.addEventListener('click', async ev => {
   const el = ev.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act;
   if (a == 'tab') go(el.dataset.t);
-  else if (a == 'tick') { S.done[el.dataset.k] = !S.done[el.dataset.k]; save(); redraw(); }
+  else if (a == 'tick') {
+    const k = el.dataset.k, d = el.dataset;
+    if (S.done[k]) { delete S.done[k]; delete S.log[k]; }
+    else { S.done[k] = true; S.log[k] = { ts: Date.now(), e: d.e, w: d.w !== '' ? +d.w : (parseFloat(S.acc[d.e]) || null), r: d.r, u: S.unit }; startRest(); }
+    save(); redraw();
+  }
+  else if (a == 'rskip') stopRest();
+  else if (a == 'r30') { rest.end += 30000; rest.fired = false; updRest(); }
   else if (a == 'day') { S.d = +el.dataset.d; save(); redraw(); }
   else if (a == 'wk') {
     const i = PROG.weeks.findIndex(w => w.week == S.w) + +el.dataset.n;
@@ -239,6 +295,7 @@ document.addEventListener('keydown', ev => { if (ev.key == 'Enter' && ev.target.
 document.addEventListener('change', ev => {
   const el = ev.target;
   if (el.dataset.act == 'inc') { S.inc = parseFloat(el.value); save(); }
+  else if (el.dataset.act == 'rest') { S.rest = +el.value; save(); }
   else if (el.id == 'imp' && el.files[0]) {
     el.files[0].text().then(tx => {
       const d = JSON.parse(tx); if (!d || typeof d !== 'object' || !d.maxes) throw 0;
