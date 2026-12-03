@@ -131,14 +131,14 @@ function vWorkout() {
     h += `<div class="card"><div class="exh"><b>${esc(name(e.id))}</b>${acc ? `<input class="wi" type="number" inputmode="decimal" step="any" placeholder="${S.unit}" aria-label="${t('weight')}" value="${esc(S.acc[e.id] || '')}" data-act="acc" data-id="${e.id}">` : ''}</div>`;
     if (e.note) h += `<div class="mut">${esc(e.note)}</div>`;
     h += note + '<div class="tiles">';
-    T.forEach((t, ti) => {
+    T.forEach((tl, ti) => {
       let top = '';
       if (!acc) {
-        const p = t.p, mid = typeof p === 'object' ? (p.min + p.max) / 2 : p;
+        const p = tl.p, mid = typeof p === 'object' ? (p.min + p.max) / 2 : p;
         const w = wt(e.basis, mid);
         top = w != null ? (typeof p === 'object' ? '~' : '') + f(w) : f(mid * 100) + '%';
       }
-      h += `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${t.opt ? 'opt' : ''}" aria-label="${t('set_n', { n: ti + 1 })}" data-act="tick" data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${t.r}</span></button>`;
+      h += `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${tl.opt ? 'opt' : ''}" aria-label="${t('set_n', { n: ti + 1 })}" data-act="tick" data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${tl.r}</span></button>`;
     });
     h += '</div></div>';
   });
@@ -155,8 +155,8 @@ function vMaxes() {
 
 function vPrograms() {
   if (err) return `<div class="card"><b>${t('load_err')}</b><p class="mut">${esc(err)}</p></div>`;
-  if (!IDX.length) return '<p class="mut">${t('loading')}</p>';
-  return '<h2>${t('nav_programs')}</h2>' + IDX.map(p => `<button class="prog ${p.id == S.pid ? 'on' : ''}" data-act="pick" data-id="${p.id}"><b>${esc(p.name)}</b><span class="mut">${t('weeks', { n: p.weeks })} · ${t('lift_days', { d: p.days_per_week.join(', ') })}</span></button>`).join('');
+  if (!IDX.length) return `<p class="mut">${t('loading')}</p>`;
+  return `<h2>${t('nav_programs')}</h2>` + IDX.map(p => `<button class="prog ${p.id == S.pid ? 'on' : ''}" data-act="pick" data-id="${p.id}"><b>${esc(p.name)}</b><span class="mut">${t('weeks', { n: p.weeks })} · ${t('lift_days', { d: p.days_per_week.join(', ') })}</span></button>`).join('');
 }
 
 function render() {
