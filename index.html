@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1318">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>GymTracker</title>
+<style>
+:root{--bg:#eef1f4;--card:#fff;--tx:#11161c;--mut:#5b6673;--line:#d5dae0;--tile:#e3e8ee;--ac:#1f5fd1;--on:#fff;--yel:#c79a00}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1318;--card:#181e25;--tx:#e8edf2;--mut:#92a0b0;--line:#2a323c;--tile:#232b34;--ac:#4b8dff;--on:#0b1220;--yel:#e8b923}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font:16px/1.4 "Avenir Next",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);font-variant-numeric:tabular-nums;padding-top:env(safe-area-inset-top,0)}
+#app{max-width:560px;margin:0 auto;padding:12px 14px calc(88px + env(safe-area-inset-bottom,0))}
+h2{margin:6px 0 12px;font-size:24px;letter-spacing:-.01em}
+.mut{color:var(--mut);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn{width:100%;min-height:48px;border:0;border-radius:12px;background:var(--ac);color:var(--on);font-weight:700;padding:0 16px}
+.btn.ghost{background:var(--tile);color:var(--tx);font-weight:600}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.bar>div{text-align:center;flex:1;line-height:1.25}
+.sq{width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:24px}
+.pills{display:flex;gap:8px;overflow-x:auto;margin-bottom:12px;padding-bottom:2px}
+.pill{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.pill.on{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.exh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.exh b{font-size:17px}
+.wi{width:92px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;text-align:right}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.tile{width:68px;height:68px;border-radius:50%;border:2px solid var(--line);background:var(--tile);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;padding:0}
+.tile b{font-size:17px}
+.tile span{font-size:13px;color:var(--mut)}
+.tile.on{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.tile.on span{color:var(--on)}
+.tile.opt{border-style:dashed}
+.rng{color:var(--yel);font-size:14px;margin:2px 0 0}
+.seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}
+.seg button{flex:1;min-height:48px;border:0;background:var(--card);font-weight:700}
+.seg button.on{background:var(--ac);color:var(--on)}
+.row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.row>span:first-child{flex:1;font-weight:600}
+.row input,.row select{width:110px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px;text-align:right}
+.row>.mut{width:24px}
+textarea{width:100%;min-height:72px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px;resize:vertical;margin-bottom:12px}
+.prog{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;min-height:60px}
+.prog.on{border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+.prog b{display:block;font-size:17px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
+nav button{flex:1;min-height:60px;border:0;background:none;font-weight:600;color:var(--mut)}
+nav button.on{color:var(--ac)}
+dialog{border:0;border-radius:16px;background:var(--card);color:var(--tx);width:min(90vw,380px);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h3{margin:0 0 8px}
+.dl{display:grid;gap:8px;margin-top:14px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav>
+  <button data-act="tab" data-t="workout">Workout</button>
+  <button data-act="tab" data-t="programs">Programs</button>
+  <button data-act="tab" data-t="maxes">Maxes</button>
+</nav>
+<dialog id="dlg"></dialog>
+<script>
+const $ = s => document.querySelector(s);
+const KEY = 'gymtracker.v1';
+const INC = { lb: [5, 2.5], kg: [2.5, 1.25] };
+const NAMES = { squat: 'Squat', bench: 'Bench', deadlift: 'Deadlift' };
+let S = { unit: 'lb', inc: 5, maxes: { squat: '', bench: '', deadlift: '' }, pid: null, w: 1, d: null, done: {}, acc: {}, notes: {} };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+let IDX = [], EX = {}, PROG = null, tab = 'workout', err = '';
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const f = n => String(+n.toFixed(2));
+const rnd = v => Math.round(v / S.inc) * S.inc;
+const wt = (b, p) => { const m = parseFloat(S.maxes[b]); return m > 0 ? rnd(m * p) : null; };
+const name = id => (EX[id] && EX[id].name.en) || id;
+
+function tilesOf(e) {
+  const T = [];
+  for (const s of e.sets) {
+    const list = Array.isArray(s.reps) ? s.reps : null;
+    const c = s.count;
+    const n = list ? list.length : (typeof c === 'object' ? c.max : c);
+    const mn = list ? n : (typeof c === 'object' ? c.min : c);
+    for (let i = 0; i < n; i++) T.push({ r: list ? list[i] : s.reps, p: s.percent, opt: i >= mn });
+  }
+  return T;
+}
+const tkey = (w, d, ei, ti) => [PROG.id, w, d, ei, ti].join('|');
+function dayDone(wk, d) {
+  if (!d.exercises.length) return false;
+  return d.exercises.every((e, ei) => tilesOf(e).every((t, ti) => t.opt || S.done[tkey(wk.week, d.day, ei, ti)]));
+}
+
+function vWorkout() {
+  if (!PROG) return `<div class="card"><p>Choose a program to start training.</p><button class="btn" data-act="tab" data-t="programs">Choose a program</button></div>`;
+  const wk = PROG.weeks.find(x => x.week == S.w) || PROG.weeks[0]; S.w = wk.week;
+  const day = wk.days.find(x => x.day == S.d) || wk.days[0]; S.d = day.day;
+  const noMax = !['squat', 'bench', 'deadlift'].every(b => parseFloat(S.maxes[b]) > 0);
+  let h = `<div class="bar"><button class="sq" aria-label="Previous week" data-act="wk" data-n="-1">‹</button><div><b>${esc(PROG.name)}</b><br><span class="mut">Week ${wk.week} of ${PROG.weeks.length}</span></div><button class="sq" aria-label="Next week" data-act="wk" data-n="1">›</button></div>`;
+  h += '<div class="pills">' + wk.days.map(d => `<button class="pill ${d.day == S.d ? 'on' : ''}" data-act="day" data-d="${d.day}">Day ${d.day}${dayDone(wk, d) ? ' ✓' : ''}</button>`).join('') + '</div>';
+  if (noMax) h += `<div class="card"><span class="mut">Enter all three maxes to see weights. Showing percentages for now.</span><button class="btn ghost" style="margin-top:10px" data-act="tab" data-t="maxes">Set maxes</button></div>`;
+  if (day.rest) h += '<div class="card"><b>Rest day</b></div>';
+  else if (day.competition) h += `<div class="card"><b>Competition day</b>${day.span ? `<div class="mut">Covers days ${day.span.join(', ')}</div>` : ''}</div>`;
+  day.exercises.forEach((e, ei) => {
+    const T = tilesOf(e), acc = e.type === 'accessory';
+    const rg = T.find(t => t.p && typeof t.p === 'object');
+    let note = '';
+    if (rg && e.basis) {
+      const lo = wt(e.basis, rg.p.min), hi = wt(e.basis, rg.p.max);
+      note = `<div class="rng">${lo != null ? `Range ${f(lo)}–${f(hi)} ${S.unit}. ` : ''}Suggested: midpoint of range</div>`;
+    }
+    h += `<div class="card"><div class="exh"><b>${esc(name(e.id))}</b>${acc ? `<input class="wi" type="number" inputmode="decimal" step="any" placeholder="${S.unit}" aria-label="Weight" value="${esc(S.acc[e.id] || '')}" data-act="acc" data-id="${e.id}">` : ''}</div>`;
+    if (e.note) h += `<div class="mut">${esc(e.note)}</div>`;
+    h += note + '<div class="tiles">';
+    T.forEach((t, ti) => {
+      let top = '';
+      if (!acc) {
+        const p = t.p, mid = typeof p === 'object' ? (p.min + p.max) / 2 : p;
+        const w = wt(e.basis, mid);
+        top = w != null ? (typeof p === 'object' ? '~' : '') + f(w) : f(mid * 100) + '%';
+      }
+      h += `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${t.opt ? 'opt' : ''}" aria-label="Set ${ti + 1}" data-act="tick" data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${t.r}</span></button>`;
+    });
+    h += '</div></div>';
+  });
+  const nk = [PROG.id, wk.week, day.day].join('|');
+  h += `<textarea placeholder="Day notes: warm-up, extra cardio, how it felt…" aria-label="Day notes" data-act="note" data-k="${nk}">${esc(S.notes[nk] || '')}</textarea>`;
+  h += `<button class="btn" data-act="next">Next day</button>`;
+  return h;
+}
+
+function vMaxes() {
+  const rows = ['squat', 'bench', 'deadlift'].map(b => `<label class="row"><span>${NAMES[b]}</span><input type="number" inputmode="decimal" step="any" value="${esc(S.maxes[b])}" data-act="max" data-b="${b}"><span class="mut">${S.unit}</span></label>`).join('');
+  return `<h2>Maxes</h2><div class="card"><div class="seg"><button class="${S.unit == 'lb' ? 'on' : ''}" data-act="unit" data-u="lb">lb</button><button class="${S.unit == 'kg' ? 'on' : ''}" data-act="unit" data-u="kg">kg</button></div>${rows}<p class="mut" style="margin-top:0">1RM or Training Max</p><label class="row"><span>Round weights to</span><select data-act="inc">${INC[S.unit].map(i => `<option value="${i}" ${i == S.inc ? 'selected' : ''}>${i}</option>`).join('')}</select><span class="mut">${S.unit}</span></label></div>`;
+}
+
+function vPrograms() {
+  if (err) return `<div class="card"><b>Couldn’t load the programs</b><p class="mut">${esc(err)}</p></div>`;
+  if (!IDX.length) return '<p class="mut">Loading programs…</p>';
+  return '<h2>Programs</h2>' + IDX.map(p => `<button class="prog ${p.id == S.pid ? 'on' : ''}" data-act="pick" data-id="${p.id}"><b>${esc(p.name)}</b><span class="mut">${p.weeks} weeks · lifting days ${p.days_per_week.join(', ')}</span></button>`).join('');
+}
+
+function render() {
+  $('#app').innerHTML = tab == 'workout' ? vWorkout() : tab == 'maxes' ? vMaxes() : vPrograms();
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.t == tab));
+}
+function redraw() { const y = scrollY; render(); scrollTo(0, y); }
+function go(t) { tab = t; render(); scrollTo(0, 0); }
+
+async function loadProg(id) {
+  const r = await fetch(`programs/${id}.json`);
+  if (!r.ok) throw new Error('Program file not found: ' + id);
+  PROG = await r.json();
+}
+function askUnit(u) {
+  const d = $('#dlg');
+  d.innerHTML = `<h3>Change units to ${u}?</h3><p class="mut">Convert your maxes, or keep the numbers and only change the unit?</p><div class="dl"><button class="btn" data-act="conv" data-u="${u}">Convert</button><button class="btn ghost" data-act="keep" data-u="${u}">Keep numbers</button><button class="btn ghost" data-act="close">Cancel</button></div>`;
+  d.showModal();
+}
+function setUnit(u, convert) {
+  const inc = INC[u][0], k = u == 'kg' ? 0.45359237 : 1 / 0.45359237;
+  if (convert) for (const b in S.maxes) { const v = parseFloat(S.maxes[b]); if (v > 0) S.maxes[b] = f(Math.round(v * k / inc) * inc); }
+  S.unit = u; S.inc = inc; save(); $('#dlg').close(); render();
+}
+function allDays() { return PROG.weeks.flatMap(w => w.days.map(d => [w.week, d.day])); }
+
+document.addEventListener('click', async ev => {
+  const el = ev.target.closest('[data-act]'); if (!el) return;
+  const a = el.dataset.act;
+  if (a == 'tab') go(el.dataset.t);
+  else if (a == 'tick') { S.done[el.dataset.k] = !S.done[el.dataset.k]; save(); redraw(); }
+  else if (a == 'day') { S.d = +el.dataset.d; save(); redraw(); }
+  else if (a == 'wk') {
+    const i = PROG.weeks.findIndex(w => w.week == S.w) + +el.dataset.n;
+    if (i >= 0 && i < PROG.weeks.length) { S.w = PROG.weeks[i].week; S.d = PROG.weeks[i].days[0].day; save(); redraw(); }
+  }
+  else if (a == 'next') {
+    const L = allDays(), i = L.findIndex(x => x[0] == S.w && x[1] == S.d);
+    if (i < L.length - 1) { S.w = L[i + 1][0]; S.d = L[i + 1][1]; save(); render(); scrollTo(0, 0); }
+  }
+  else if (a == 'unit') { if (el.dataset.u != S.unit) askUnit(el.dataset.u); }
+  else if (a == 'conv') setUnit(el.dataset.u, true);
+  else if (a == 'keep') setUnit(el.dataset.u, false);
+  else if (a == 'close') $('#dlg').close();
+  else if (a == 'pick') {
+    try { await loadProg(el.dataset.id); S.pid = el.dataset.id; S.w = 1; S.d = null; save(); go('workout'); }
+    catch (e) { err = e.message; render(); }
+  }
+});
+document.addEventListener('input', ev => {
+  const el = ev.target, a = el.dataset.act;
+  if (a == 'max') S.maxes[el.dataset.b] = el.value;
+  else if (a == 'acc') S.acc[el.dataset.id] = el.value;
+  else if (a == 'note') S.notes[el.dataset.k] = el.value;
+  else return;
+  save();
+});
+document.addEventListener('change', ev => {
+  const el = ev.target;
+  if (el.dataset.act == 'inc') { S.inc = parseFloat(el.value); save(); }
+});
+
+(async function init() {
+  try {
+    const [i, x] = await Promise.all([fetch('programs/index.json').then(r => r.json()), fetch('exercises.json').then(r => r.json())]);
+    IDX = i.programs; x.exercises.forEach(e => EX[e.id] = e);
+    if (S.pid) await loadProg(S.pid);
+  } catch (e) {
+    err = 'Open this page from GitHub Pages (or a local web server), not as a local file. ' + e.message;
+  }
+  const noMax = !['squat', 'bench', 'deadlift'].some(b => parseFloat(S.maxes[b]) > 0);
+  tab = noMax ? 'maxes' : (PROG ? 'workout' : 'programs');
+  render();
+})();
+</script>
+</body>
+</html>

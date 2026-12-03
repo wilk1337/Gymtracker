@@ -1,0 +1,2477 @@
+{
+ "format": 1,
+ "family": "sheiko",
+ "id": "sheiko-msic-prep",
+ "name": "MSIC Prep",
+ "source_tab": "MSIC PREP",
+ "weeks": [
+  {
+   "week": 1,
+   "days": [
+    {
+     "day": 1,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 1 (MON)"
+    },
+    {
+     "day": 2,
+     "exercises": [
+      {
+       "id": "deadlift_from_boxes",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.7,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": [
+        {
+         "reps": 6,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 2 (TUES)"
+    },
+    {
+     "day": 3,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "squat_with_bands",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 3 (WED)"
+    },
+    {
+     "day": 5,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 4,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "triceps",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 3
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 4 (FRI)"
+    },
+    {
+     "day": 6,
+     "exercises": [
+      {
+       "id": "deadlift_to_knees",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "reverse_band_deadlift",
+       "sets": [
+        {
+         "percent": 0.65,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.85,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.95,
+         "reps": 3,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "leg_press",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 3
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 5 (SAT)"
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "days": [
+    {
+     "day": 1,
+     "exercises": [
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 2
+        },
+        {
+         "percent": 0.9,
+         "reps": 1,
+         "count": 3
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 1 (MON)"
+    },
+    {
+     "day": 2,
+     "exercises": [
+      {
+       "id": "deadlift_from_boxes",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 2,
+         "count": 2
+        },
+        {
+         "percent": 0.75,
+         "reps": 1,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "incline_bench_press",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 6
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": [
+        {
+         "reps": 6,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 2 (TUES)"
+    },
+    {
+     "day": 3,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 2
+        },
+        {
+         "percent": 0.9,
+         "reps": 1,
+         "count": 3
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 2
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "reverse_band_deadlift",
+       "sets": [
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 4,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 4,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 3 (WED)"
+    },
+    {
+     "day": 5,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 2
+        },
+        {
+         "percent": 0.9,
+         "reps": 1,
+         "count": 3
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 2
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 2,
+         "count": 6
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 3
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 4 (FRI)"
+    },
+    {
+     "day": 6,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "triceps",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 5 (SAT)"
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "days": [
+    {
+     "day": 1,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 1 (MON)"
+    },
+    {
+     "day": 2,
+     "exercises": [
+      {
+       "id": "deadlift_from_boxes",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.65,
+         "reps": 2,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 2
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "squat_with_bands",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 2 (TUES)"
+    },
+    {
+     "day": 3,
+     "exercises": [
+      {
+       "id": "deadlift_to_knees",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "incline_bench_press",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 3 (WED)"
+    },
+    {
+     "day": 5,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 4,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 7
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 4 (FRI)"
+    },
+    {
+     "day": 6,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 5,
+         "count": 2
+        },
+        {
+         "percent": 0.75,
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "reverse_band_deadlift",
+       "sets": [
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 7,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 4,
+         "count": 2
+        },
+        {
+         "percent": 0.9,
+         "reps": 4,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "triceps",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "squat_with_bands",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 5 (SAT)"
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "days": [
+    {
+     "day": 1,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 2
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 1 (MON)"
+    },
+    {
+     "day": 2,
+     "exercises": [
+      {
+       "id": "deadlift_from_boxes",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 2,
+         "count": 2
+        },
+        {
+         "percent": 0.75,
+         "reps": 1,
+         "count": 3
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 2,
+         "count": 6
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 3
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 2 (TUES)"
+    },
+    {
+     "day": 3,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.9,
+         "reps": 2,
+         "count": 2
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "reverse_band_deadlift",
+       "sets": [
+        {
+         "percent": 0.65,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.85,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.95,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 1.05,
+         "reps": 2,
+         "count": 2
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 2,
+         "count": 2
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 3 (WED)"
+    },
+    {
+     "day": 5,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 3
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 3
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 4 (FRI)"
+    },
+    {
+     "day": 6,
+     "exercises": [
+      {
+       "id": "deadlift_to_knees",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "dumbbell_overhead_press",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 6
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "leg_press",
+       "sets": [
+        {
+         "reps": 4,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 5 (SAT)"
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "days": [
+    {
+     "day": 1,
+     "exercises": [
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 5,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 1 (MON)"
+    },
+    {
+     "day": 2,
+     "exercises": [
+      {
+       "id": "deadlift_from_boxes",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.7,
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": [
+        {
+         "reps": 6,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "good_morning",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 2 (TUES)"
+    },
+    {
+     "day": 3,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.55,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.65,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.75,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.85,
+         "reps": 2,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "reverse_band_deadlift",
+       "sets": [
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.9,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 1.0,
+         "reps": 2,
+         "count": 3
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "abs",
+       "sets": [
+        {
+         "reps": 8,
+         "count": 4
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 3 (WED)"
+    },
+    {
+     "day": 5,
+     "exercises": [
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "squat",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 3,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "squat"
+      },
+      {
+       "id": "bench_press",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 5,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 5,
+         "count": 4
+        }
+       ],
+       "type": "main",
+       "basis": "bench"
+      },
+      {
+       "id": "dumbbell_fly",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "leg_press",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 4 (FRI)"
+    },
+    {
+     "day": 6,
+     "exercises": [
+      {
+       "id": "deadlift",
+       "sets": [
+        {
+         "percent": 0.5,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.6,
+         "reps": 3,
+         "count": 1
+        },
+        {
+         "percent": 0.7,
+         "reps": 3,
+         "count": 2
+        },
+        {
+         "percent": 0.8,
+         "reps": 2,
+         "count": 6
+        }
+       ],
+       "type": "main",
+       "basis": "deadlift"
+      },
+      {
+       "id": "incline_bench_press",
+       "sets": [
+        {
+         "reps": 3,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "floor_press",
+       "sets": [
+        {
+         "reps": 2,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      },
+      {
+       "id": "triceps",
+       "sets": [
+        {
+         "reps": 10,
+         "count": 5
+        }
+       ],
+       "type": "accessory",
+       "basis": null
+      }
+     ],
+     "source_label": "DAY 5 (SAT)"
+    }
+   ]
+  }
+ ],
+ "uses_column": "Raw"
+}

@@ -1,0 +1,392 @@
+{
+ "format": 1,
+ "exercises": [
+  {
+   "id": "squat",
+   "basis": "squat",
+   "type": "main",
+   "name": {
+    "en": "Squat",
+    "pl": "Przysiad"
+   }
+  },
+  {
+   "id": "front_squat",
+   "basis": "squat",
+   "type": "main",
+   "name": {
+    "en": "Front squat",
+    "pl": "Przysiad przedni"
+   }
+  },
+  {
+   "id": "squat_deep",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Squat (deep)",
+    "pl": "Przysiad głęboki"
+   }
+  },
+  {
+   "id": "bottom_up_squat",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Bottom-up squat",
+    "pl": "Przysiad z dolnej pozycji"
+   }
+  },
+  {
+   "id": "pistol_squat",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Pistol squat",
+    "pl": "Przysiad na jednej nodze (pistolet)"
+   }
+  },
+  {
+   "id": "squat_with_bands",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Squat with bands",
+    "pl": "Przysiad z taśmami"
+   }
+  },
+  {
+   "id": "bench_press",
+   "basis": "bench",
+   "type": "main",
+   "name": {
+    "en": "Bench press",
+    "pl": "Wyciskanie leżąc"
+   }
+  },
+  {
+   "id": "narrow_grip_bench_press",
+   "basis": "bench",
+   "type": "main",
+   "name": {
+    "en": "Narrow-grip bench press",
+    "pl": "Wyciskanie leżąc wąskim chwytem"
+   }
+  },
+  {
+   "id": "incline_bench_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Incline bench press",
+    "pl": "Wyciskanie na ławce skośnej"
+   }
+  },
+  {
+   "id": "dumbbell_bench_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dumbbell bench press",
+    "pl": "Wyciskanie hantli leżąc"
+   }
+  },
+  {
+   "id": "dumbbell_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dumbbell press",
+    "pl": "Wyciskanie hantli"
+   }
+  },
+  {
+   "id": "incline_dumbbell_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Incline dumbbell press",
+    "pl": "Wyciskanie hantli na ławce skośnej"
+   }
+  },
+  {
+   "id": "dumbbell_overhead_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dumbbell overhead press",
+    "pl": "Wyciskanie hantli nad głowę"
+   }
+  },
+  {
+   "id": "press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Press",
+    "pl": "Wyciskanie nad głowę"
+   }
+  },
+  {
+   "id": "floor_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Floor press",
+    "pl": "Wyciskanie leżąc z podłogi"
+   }
+  },
+  {
+   "id": "dumbbell_fly",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dumbbell fly",
+    "pl": "Rozpiętki z hantlami"
+   }
+  },
+  {
+   "id": "dip",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dip",
+    "pl": "Dipy (pompki na poręczach)"
+   }
+  },
+  {
+   "id": "dip_weighted",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dip (weighted)",
+    "pl": "Dipy z obciążeniem"
+   }
+  },
+  {
+   "id": "french_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "French press",
+    "pl": "Wyciskanie francuskie"
+   }
+  },
+  {
+   "id": "triceps",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Triceps",
+    "pl": "Triceps"
+   }
+  },
+  {
+   "id": "push_up",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Push-up",
+    "pl": "Pompki"
+   }
+  },
+  {
+   "id": "push_up_wide_grip",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Push-up (wide grip)",
+    "pl": "Pompki szerokim chwytem"
+   }
+  },
+  {
+   "id": "shoulders",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Shoulders",
+    "pl": "Barki"
+   }
+  },
+  {
+   "id": "deadlift",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Deadlift",
+    "pl": "Martwy ciąg"
+   }
+  },
+  {
+   "id": "deadlift_from_boxes",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Deadlift from boxes",
+    "pl": "Martwy ciąg z podwyższenia"
+   }
+  },
+  {
+   "id": "deadlift_to_knees",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Deadlift to knees",
+    "pl": "Martwy ciąg do kolan"
+   }
+  },
+  {
+   "id": "deficit_deadlift",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Deficit deadlift",
+    "pl": "Martwy ciąg z deficytu"
+   }
+  },
+  {
+   "id": "snatch_grip_deadlift",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Snatch-grip deadlift",
+    "pl": "Martwy ciąg chwytem rwaniowym"
+   }
+  },
+  {
+   "id": "snatch_grip_rack_pull",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Snatch-grip rack pull",
+    "pl": "Rack pull chwytem rwaniowym"
+   }
+  },
+  {
+   "id": "reverse_band_deadlift",
+   "basis": "deadlift",
+   "type": "main",
+   "name": {
+    "en": "Reverse-band deadlift",
+    "pl": "Martwy ciąg z odwróconymi taśmami"
+   }
+  },
+  {
+   "id": "good_morning",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Good morning",
+    "pl": "Good morning (skłony ze sztangą)"
+   }
+  },
+  {
+   "id": "good_morning_standing",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Good morning (standing)",
+    "pl": "Good morning stojąc"
+   }
+  },
+  {
+   "id": "good_morning_sitting",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Good morning (sitting)",
+    "pl": "Good morning siedząc"
+   }
+  },
+  {
+   "id": "back_extension",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Back extension",
+    "pl": "Wyprosty tułowia na ławce rzymskiej"
+   }
+  },
+  {
+   "id": "barbell_row",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Barbell row",
+    "pl": "Wiosłowanie sztangą"
+   }
+  },
+  {
+   "id": "pull_up",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Pull-up / Chin-up",
+    "pl": "Podciąganie na drążku"
+   }
+  },
+  {
+   "id": "lats",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Lats",
+    "pl": "Najszersze grzbietu"
+   }
+  },
+  {
+   "id": "lat_pulldown",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Lat pulldown",
+    "pl": "Ściąganie drążka wyciągu górnego"
+   }
+  },
+  {
+   "id": "leg_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Leg press",
+    "pl": "Wypychanie na suwnicy"
+   }
+  },
+  {
+   "id": "leg_curl",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Leg curl",
+    "pl": "Uginanie nóg"
+   }
+  },
+  {
+   "id": "leg_extension",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Leg extension",
+    "pl": "Prostowanie nóg"
+   }
+  },
+  {
+   "id": "lunge",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Lunge",
+    "pl": "Wykroki"
+   }
+  },
+  {
+   "id": "abs",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Abs",
+    "pl": "Brzuch"
+   }
+  }
+ ]
+}

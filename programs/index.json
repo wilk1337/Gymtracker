@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "programs": [
+  {
+   "id": "sheiko-29",
+   "name": "Sheiko #29",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-30",
+   "name": "Sheiko #30",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-31",
+   "name": "Sheiko #31",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-32",
+   "name": "Sheiko #32",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-37",
+   "name": "Sheiko #37",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-39",
+   "name": "Sheiko #39",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-40",
+   "name": "Sheiko #40",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "sheiko-cms-ms-prep-1",
+   "name": "CMS-MS Prep (1)",
+   "family": "sheiko",
+   "weeks": 4,
+   "days_per_week": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "sheiko-cms-ms-prep-2",
+   "name": "CMS-MS Prep (2)",
+   "family": "sheiko",
+   "weeks": 6,
+   "days_per_week": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "sheiko-cms-ms-prep-3",
+   "name": "CMS-MS Prep (3)",
+   "family": "sheiko",
+   "weeks": 5,
+   "days_per_week": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "sheiko-cms-ms-comp",
+   "name": "CMS-MS Comp",
+   "family": "sheiko",
+   "weeks": 5,
+   "days_per_week": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "sheiko-msic-prep",
+   "name": "MSIC Prep",
+   "family": "sheiko",
+   "weeks": 5,
+   "days_per_week": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "sheiko-msic-comp",
+   "name": "MSIC Comp",
+   "family": "sheiko",
+   "weeks": 5,
+   "days_per_week": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  }
+ ]
+}
