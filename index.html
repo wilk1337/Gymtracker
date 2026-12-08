@@ -38,6 +38,13 @@ button{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tile.on{background:var(--ac);border-color:var(--ac);color:var(--on)}
 .tile.on span{color:var(--on)}
 .tile.opt{border-style:dashed}
+.tiles.ec{flex-wrap:nowrap;gap:6px}
+.ecell{display:flex;flex-direction:column;align-items:center;gap:6px;width:58px}
+.ecell .tile{width:58px;height:58px}
+.ecell .tile span{font-size:16px;font-weight:700;color:var(--tx)}
+.ecell .tile.on span{color:var(--on)}
+.ecell .wi{width:58px;min-height:40px;padding:0 4px;text-align:center}
+.wi.inh{color:var(--mut)}
 .rng{color:var(--yel);font-size:14px;margin:2px 0 0}
 .seg{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}
 .seg button{flex:1;min-height:48px;border:0;background:var(--card);font-weight:700}
@@ -80,7 +87,7 @@ const $ = s => document.querySelector(s);
 const KEY = 'gymtracker.v1';
 const INC = { lb: [5, 2.5], kg: [2.5, 1.25] };
 const NAMES = { squat: 'Squat', bench: 'Bench', deadlift: 'Deadlift' };
-let S = { unit: 'lb', inc: 5, maxes: { squat: '', bench: '', deadlift: '' }, lang: 'system', plan: [], pi: 0, between: false, rest: 180, log: {}, cardio: {}, supps: [], pid: null, w: 1, d: null, done: {}, acc: {}, notes: {} };
+let S = { unit: 'lb', inc: 5, maxes: { squat: '', bench: '', deadlift: '' }, lang: 'system', wts: {}, plan: [], pi: 0, between: false, rest: 180, log: {}, cardio: {}, supps: [], pid: null, w: 1, d: null, done: {}, acc: {}, notes: {} };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 let IDX = [], EX = {}, PROG = null, tab = 'workout', err = '';
@@ -109,11 +116,19 @@ function tilesOf(e) {
     const c = s.count;
     const n = list ? list.length : (typeof c === 'object' ? c.max : c);
     const mn = list ? n : (typeof c === 'object' ? c.min : c);
-    for (let i = 0; i < n; i++) T.push({ r: list ? list[i] : s.reps, p: s.percent, opt: i >= mn });
+    for (let i = 0; i < n; i++) T.push({ r: list ? list[i] : s.reps, p: s.percent, opt: i >= mn, fac: s.factor_of_first });
   }
   return T;
 }
 const tkey = (w, d, ei, ti) => [PROG.id, w, d, ei, ti].join('|');
+const wkey = (w, sl, ei, ti) => [PROG.id, w, sl, ei, ti].join('|');
+function effW(w, sl, ei, ti, fac) {
+  const find = (n) => { for (let x = w; x >= 1; x--) { const v = S.wts[wkey(x, sl, ei, n)]; if (v !== undefined) return { v, own: x == w }; } return null; };
+  const o = find(ti);
+  if (o) return o;
+  const b = fac && find(0), bv = b && parseFloat(b.v);
+  return bv > 0 ? { v: raw(rnd(bv * fac)), own: false } : null;
+}
 function dayDone(wk, d) {
   if (!d.exercises.length) return false;
   return d.exercises.every((e, ei) => tilesOf(e).every((t, ti) => t.opt || S.done[tkey(wk.week, d.day, ei, ti)]));
@@ -130,20 +145,23 @@ function vWorkout() {
   let h = `<div class="bar"><button class="sq" aria-label="${t('prev_week')}" data-act="wk" data-n="-1">‹</button><div><b>${esc(PROG.name)}</b><br><span class="mut">${t('week_of', { n: wk.week, m: PROG.weeks.length })}${S.plan.length > 1 ? ' · ' + t('plan_pos', { n: S.pi + 1, m: S.plan.length }) : ''}</span></div><button class="sq" aria-label="${t('next_week')}" data-act="wk" data-n="1">›</button></div>`;
   h += '<div class="pills">' + [1, 2, 3, 4, 5, 6, 7].map(n => { const d = slotDay(n), dn = d ? dayDone(wk, d) : !!(S.cardio[[PROG.id, wk.week, n].join('|')] || {}).done; return `<button class="pill ${n == S.d ? 'on' : ''} ${d ? '' : 'cd'}" data-act="day" data-d="${n}">${t('day', { n })}${dn ? ' ✓' : ''}</button>`; }).join('') + '</div>';
   if (noMax) h += `<div class="card"><span class="mut">${t('need_maxes')}</span><button class="btn ghost" style="margin-top:10px" data-act="tab" data-t="maxes">${t('set_maxes')}</button></div>`;
+  if (day.title) h += `<h3 style="margin:0 0 6px">${esc(day.title[lang()] || day.title.en)}</h3>`;
+  const nt = day.note && (typeof day.note === 'object' ? (day.note[lang()] || day.note.en) : day.note);
+  if (nt) h += `<p class="mut" style="margin:0 0 12px">${esc(nt)}</p>`;
   if (day.cardio) h += cardioCard(wk);
   if (day.rest) h += `<div class="card"><b>${t('rest_day')}</b></div>`;
   else if (day.competition) h += `<div class="card"><b>${t('comp_day')}</b>${day.span ? `<div class="mut">${t('covers', { d: day.span.join(', ') })}</div>` : ''}</div>`;
   day.exercises.forEach((e, ei) => {
-    const T = tilesOf(e), acc = e.type === 'accessory';
+    const T = tilesOf(e), ent = e.type === 'entry', acc = e.type === 'accessory' || ent;
     const rg = T.find(t => t.p && typeof t.p === 'object');
     let note = '';
     if (rg && e.basis) {
       const lo = wt(e.basis, rg.p.min), hi = wt(e.basis, rg.p.max);
       note = `<div class="rng">${lo != null ? `${t('range', { a: f(lo), b: f(hi), u: S.unit })} ` : ''}${t('midpoint')}</div>`;
     }
-    h += `<div class="card"><div class="exh"><b>${esc(name(e.id))}</b>${acc ? `<input class="wi" type="number" inputmode="decimal" step="any" placeholder="${S.unit}" aria-label="${t('weight')}" value="${esc(S.acc[e.id] || '')}" data-act="acc" data-id="${e.id}">` : ''}</div>`;
+    h += `<div class="card"><div class="exh"><b>${esc(name(e.id))}</b>${acc && !ent ? `<input class="wi" type="number" inputmode="decimal" step="any" placeholder="${S.unit}" aria-label="${t('weight')}" value="${esc(S.acc[e.id] || '')}" data-act="acc" data-id="${e.id}">` : ''}</div>`;
     if (e.note) h += `<div class="mut">${esc(e.note)}</div>`;
-    h += note + '<div class="tiles">';
+    h += note + `<div class="tiles${ent ? ' ec' : ''}">`;
     T.forEach((tl, ti) => {
       let top = '', nw = '';
       if (!acc) {
@@ -151,7 +169,10 @@ function vWorkout() {
         const w = wt(e.basis, mid); nw = w != null ? w : '';
         top = w != null ? (typeof p === 'object' ? '~' : '') + f(w) : f(mid * 100) + '%';
       }
-      h += `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${tl.opt ? 'opt' : ''}" aria-label="${t('set_n', { n: ti + 1 })}" data-act="tick" data-e="${e.id}" data-w="${nw}" data-r="${tl.r}" data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${tl.r}</span></button>`;
+      const tb = `<button class="tile ${S.done[tkey(wk.week, day.day, ei, ti)] ? 'on' : ''} ${tl.opt ? 'opt' : ''}" aria-label="${t('set_n', { n: ti + 1 })}" data-act="tick" data-e="${e.id}" data-w="${nw}" data-r="${tl.r}"${ent ? ` data-ent="1" data-wk="${wk.week}" data-sl="${day.day}" data-ei="${ei}" data-ti="${ti}" data-fac="${tl.fac || ''}"` : ''} data-k="${tkey(wk.week, day.day, ei, ti)}">${top ? `<b>${top}</b>` : ''}<span>×${tl.r == 'failure' ? 'MAX' : tl.r}</span></button>`;
+      const o = ent ? effW(wk.week, day.day, ei, ti, tl.fac) : null;
+      const inp = ent ? `<input class="wi${o && o.own ? '' : ' inh'}" type="number" inputmode="decimal" step="any" placeholder="${S.unit}" aria-label="${t('weight')}" value="${o ? esc(o.v) : ''}" data-act="swt" data-k="${wkey(wk.week, day.day, ei, ti)}">` : '';
+      h += ent ? `<div class="ecell">${tb}${inp}</div>` : tb;
     });
     h += '</div></div>';
   });
@@ -242,6 +263,7 @@ function askUnit(u) {
 function setUnit(u, convert) {
   const inc = INC[u][0], k = u == 'kg' ? 0.45359237 : 1 / 0.45359237;
   if (convert) for (const b in S.maxes) { const v = parseFloat(S.maxes[b]); if (v > 0) S.maxes[b] = raw(Math.round(v * k / inc) * inc); }
+  if (convert) for (const o of [S.acc, S.wts]) for (const q in o) { const v = parseFloat(o[q]); if (v > 0) o[q] = raw(Math.round(v * k / inc) * inc); }
   S.unit = u; S.inc = inc; save(); $('#dlg').close(); render();
 }
 function allDays() { return PROG.weeks.flatMap(w => [1, 2, 3, 4, 5, 6, 7].map(n => [w.week, n])); }
@@ -276,7 +298,7 @@ document.addEventListener('click', async ev => {
   else if (a == 'tick') {
     const k = el.dataset.k, d = el.dataset;
     if (S.done[k]) { delete S.done[k]; delete S.log[k]; }
-    else { S.done[k] = true; S.log[k] = { ts: Date.now(), e: d.e, w: d.w !== '' ? +d.w : (parseFloat(S.acc[d.e]) || null), r: d.r, u: S.unit }; startRest(); }
+    else { S.done[k] = true; S.log[k] = { ts: Date.now(), e: d.e, w: d.ent ? ((effW(+d.wk, +d.sl, +d.ei, +d.ti, +d.fac || 0) || {}).v * 1 || null) : d.w !== '' ? +d.w : (parseFloat(S.acc[d.e]) || null), r: d.r, u: S.unit }; startRest(); }
     save(); redraw();
   }
   else if (a == 'rskip') stopRest();
@@ -323,6 +345,7 @@ document.addEventListener('input', ev => {
   else if (a == 'acc') S.acc[el.dataset.id] = el.value;
   else if (a == 'note') S.notes[el.dataset.k] = el.value;
   else if (a == 'cardio') (S.cardio[el.dataset.k] || (S.cardio[el.dataset.k] = {})).text = el.value;
+  else if (a == 'swt') { if (el.value === '') delete S.wts[el.dataset.k]; else S.wts[el.dataset.k] = el.value; }
   else return;
   save();
 });

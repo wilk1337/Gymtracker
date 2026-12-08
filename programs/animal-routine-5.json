@@ -1,0 +1,3963 @@
+{
+ "format": 1,
+ "family": "animal",
+ "id": "animal-routine-5",
+ "name": "Animal Routine 5",
+ "source": "Animal Pak, Training Routine 5",
+ "weeks": [
+  {
+   "week": 1,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Quads / Hams",
+      "pl": "Czworogłowe / dwugłowe ud"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "squat",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_extension",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "Back / Delts / Calves",
+      "pl": "Plecy / barki / łydki"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "deadlift",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "shrugs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_front_military_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dumbbell_rear_delt_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "Back / Biceps",
+      "pl": "Plecy / biceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "behind_the_neck_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "front_lat_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_row",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "straight_bar_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "preacher_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "alternate_seated_dumbbell_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Chest / Triceps",
+      "pl": "Klatka / triceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dip",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "tricep_cable_pushdown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "toe_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 7,
+     "rest": true,
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Quads / Hams",
+      "pl": "Czworogłowe / dwugłowe ud"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "squat",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_extension",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "Back / Delts / Calves",
+      "pl": "Plecy / barki / łydki"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "deadlift",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "shrugs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_front_military_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dumbbell_rear_delt_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "Back / Biceps",
+      "pl": "Plecy / biceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "behind_the_neck_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "front_lat_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_row",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "straight_bar_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "preacher_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "alternate_seated_dumbbell_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Chest / Triceps",
+      "pl": "Klatka / triceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dip",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "tricep_cable_pushdown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "toe_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 7,
+     "rest": true,
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Quads / Hams",
+      "pl": "Czworogłowe / dwugłowe ud"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "squat",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_extension",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "Back / Delts / Calves",
+      "pl": "Plecy / barki / łydki"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "deadlift",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "shrugs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_front_military_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dumbbell_rear_delt_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "Back / Biceps",
+      "pl": "Plecy / biceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "behind_the_neck_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "front_lat_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_row",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "straight_bar_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "preacher_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "alternate_seated_dumbbell_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Chest / Triceps",
+      "pl": "Klatka / triceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dip",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "tricep_cable_pushdown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "toe_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 7,
+     "rest": true,
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Quads / Hams",
+      "pl": "Czworogłowe / dwugłowe ud"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "squat",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_extension",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "Back / Delts / Calves",
+      "pl": "Plecy / barki / łydki"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "deadlift",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "shrugs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_front_military_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dumbbell_rear_delt_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "Back / Biceps",
+      "pl": "Plecy / biceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "behind_the_neck_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "front_lat_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_row",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "straight_bar_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "preacher_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "alternate_seated_dumbbell_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Chest / Triceps",
+      "pl": "Klatka / triceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dip",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "tricep_cable_pushdown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "toe_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 7,
+     "rest": true,
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Quads / Hams",
+      "pl": "Czworogłowe / dwugłowe ud"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "squat",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_extension",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "Back / Delts / Calves",
+      "pl": "Plecy / barki / łydki"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "deadlift",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "shrugs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_front_military_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dumbbell_rear_delt_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "Back / Biceps",
+      "pl": "Plecy / biceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "behind_the_neck_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "front_lat_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_row",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "straight_bar_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "preacher_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "alternate_seated_dumbbell_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Chest / Triceps",
+      "pl": "Klatka / triceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dip",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "tricep_cable_pushdown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "toe_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 7,
+     "rest": true,
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "en": "Quads / Hams",
+      "pl": "Czworogłowe / dwugłowe ud"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "squat",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "leg_extension",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "en": "Back / Delts / Calves",
+      "pl": "Plecy / barki / łydki"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "deadlift",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "shrugs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_front_military_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dumbbell_rear_delt_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 3,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 4,
+     "title": {
+      "en": "Back / Biceps",
+      "pl": "Plecy / biceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "behind_the_neck_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "front_lat_pulldown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "seated_row",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "straight_bar_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "preacher_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "alternate_seated_dumbbell_curl",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "abs",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 5,
+     "title": {
+      "en": "Chest / Triceps",
+      "pl": "Klatka / triceps"
+     },
+     "note": {
+      "en": "Each set heavier: 8, 6, 4, 2 reps, then set 5 at 50% of set 1’s weight, to failure. 20 min cardio after training; 10 min stretching before and after.",
+      "pl": "Każda seria cięższa: 8, 6, 4, 2 powtórzenia, a seria 5 to 50% ciężaru serii 1, do upadku. Po treningu 20 min cardio; 10 min rozciągania przed i po."
+     },
+     "exercises": [
+      {
+       "id": "bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_bench_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "incline_dumbbell_press",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "dip",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "tricep_cable_pushdown",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 8,
+         "count": 1
+        },
+        {
+         "reps": 6,
+         "count": 1
+        },
+        {
+         "reps": 4,
+         "count": 1
+        },
+        {
+         "reps": 2,
+         "count": 1
+        },
+        {
+         "reps": "failure",
+         "count": 1,
+         "factor_of_first": 0.5
+        }
+       ]
+      },
+      {
+       "id": "toe_raise",
+       "type": "entry",
+       "basis": null,
+       "sets": [
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        },
+        {
+         "reps": 12,
+         "count": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": 6,
+     "rest": true,
+     "exercises": []
+    },
+    {
+     "day": 7,
+     "rest": true,
+     "exercises": []
+    }
+   ]
+  }
+ ]
+}
