@@ -387,6 +387,105 @@
     "en": "Abs",
     "pl": "Brzuch"
    }
+  },
+  {
+   "id": "shrugs",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Shrugs",
+    "pl": "Szrugsy (wzruszenia ramion)"
+   }
+  },
+  {
+   "id": "seated_front_military_press",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Seated front military press",
+    "pl": "Wyciskanie żołnierskie siedząc"
+   }
+  },
+  {
+   "id": "dumbbell_rear_delt_raise",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Dumbbell rear delt raise",
+    "pl": "Wznosy hantli w opadzie tułowia"
+   }
+  },
+  {
+   "id": "behind_the_neck_pulldown",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Behind-the-neck pulldown",
+    "pl": "Ściąganie drążka za kark"
+   }
+  },
+  {
+   "id": "front_lat_pulldown",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Front lat pulldown",
+    "pl": "Ściąganie drążka do klatki"
+   }
+  },
+  {
+   "id": "seated_row",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Seated row",
+    "pl": "Wiosłowanie siedząc na wyciągu"
+   }
+  },
+  {
+   "id": "straight_bar_curl",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Bicep curl (straight bar)",
+    "pl": "Uginanie ramion ze sztangą prostą"
+   }
+  },
+  {
+   "id": "preacher_curl",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Preacher curl",
+    "pl": "Uginanie ramion na modlitewniku"
+   }
+  },
+  {
+   "id": "alternate_seated_dumbbell_curl",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Alternate seated dumbbell curl",
+    "pl": "Uginanie ramion z hantlami naprzemiennie siedząc"
+   }
+  },
+  {
+   "id": "tricep_cable_pushdown",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Triceps cable pushdown",
+    "pl": "Prostowanie ramion na wyciągu górnym"
+   }
+  },
+  {
+   "id": "toe_raise",
+   "basis": null,
+   "type": "accessory",
+   "name": {
+    "en": "Toe raise",
+    "pl": "Wspięcia na palce"
+   }
   }
  ]
 }
